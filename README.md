@@ -1,17 +1,10 @@
 # widget_basic
 
-A new Flutter project.
+<img width="508" height="104" alt="Screenshot 2026-07-03 194243" src="https://github.com/user-attachments/assets/87991fd0-5955-4af6-a34e-980b10ef9215" />
+<img width="505" height="94" alt="Screenshot 2026-07-03 195031" src="https://github.com/user-attachments/assets/9cabe9a2-0a06-4091-80dd-69c4f4468945" />
+<img width="506" height="102" alt="Screenshot 2026-07-03 195930" src="https://github.com/user-attachments/assets/03ba367c-14a0-43fb-8e44-157a5dd8fda0" />
+<img width="505" height="101" alt="Screenshot 2026-07-03 200521" src="https://github.com/user-attachments/assets/e2a14366-083c-48f9-b6c8-731a59de4b4d" />
+<img width="500" height="93" alt="Screenshot 2026-07-03 201006" src="https://github.com/user-attachments/assets/30376a22-70db-459d-b909-e83ff32c2866" />
 
-## Getting Started
 
-This project is a starting point for a Flutter application.
 
-A few resources to get you started if this is your first Flutter project:
-
-- [Learn Flutter](https://docs.flutter.dev/get-started/learn-flutter)
-- [Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Flutter learning resources](https://docs.flutter.dev/reference/learning-resources)
-
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
